@@ -1,68 +1,91 @@
-<h1 align="center">Muhammad Ali</h1>
+<div align="center">
+
+<img src="assets/header.svg" alt="Muhammad Ali · Computer Science · University of Lahore" width="100%"/>
+
+<img src="assets/typing.svg" alt="Applied machine learning · Data engineering · Frontend development" width="85%"/>
+
+<br>
+
+<a href="https://www.linkedin.com/in/muhammadali499/"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://github.com/mali499?tab=repositories"><img src="assets/repos.svg" alt="Repositories" /></a>
+<a href="https://mali499.github.io/Sidcup-Family-Golf/"><img src="assets/demo.svg" alt="Live Demo" /></a>
+ 
+</div>
+
+## `> whoami`
+
+I’m Muhammad Ali, a computer science student in Lahore, Pakistan. I work on machine learning and interactive websites. Right now, I’m building a tool that helps investors explore Pakistani stocks and see how their risk preferences affect a portfolio.
+
+## `> tech_stack`
 
 <p align="center">
-  <strong>Applied Machine Learning · Data Engineering · Frontend Development</strong><br>
-  Computer Science · University of Lahore · Lahore, Pakistan
+<img src="assets/tech.svg" alt="Python, FastAPI, MongoDB, GitHub Actions, C++, JavaScript, HTML, CSS, Git and GitHub" width="80%"/>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammadali499/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="#final-year-project">Final year project</a> &nbsp;·&nbsp;
-  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="https://mali499.github.io/Sidcup-Family-Golf/">Live demo</a>
-</p>
+## `> final_year_project`
 
-I like working on both sides of a data problem. What can a model learn from the information available today? How can I make the result easy to explore on screen?
-
-## Final year project
+<img src="assets/status.svg" alt="Phase 1 · In development" />
 
 ### AI-Based Stock Portfolio Optimization & Trend Prediction
 
-**Phase 1 · In development**
+<table width="100%">
+<tr>
+<td width="33%" align="center"><h2>~450</h2>PSX stocks</td>
+<td width="34%" align="center"><h2>800K+</h2>Historical records</td>
+<td width="33%" align="center"><h2>~10 years</h2>Daily prices</td>
+</tr>
+</table>
 
-My team and I are building a platform for exploring stocks listed on the Pakistan Stock Exchange. Our goal is to help investors compare companies, understand price trends and build portfolios around their risk preferences.
+Our prototype groups stocks by risk using K-means. GitHub Actions runs daily updates from third-party data sources, and recovery scripts fill gaps in the price history.
 
-**~450 stocks** &nbsp; / &nbsp; **800,000+ historical records** &nbsp; / &nbsp; **~10 years of daily prices**
+**What we’re building**
 
-We collect prices from third-party sources. GitHub Actions schedules daily updates, and recovery scripts help fill gaps in the price history. Our first prototype uses K-means clustering to explore how stocks group by risk.
-
-#### What we’re building
-
-| Feature | What users will be able to do |
+| Feature | What investors can do |
 | --- | --- |
-| Investor profile | Sign in, set risk preferences and update them as goals change. |
-| Dashboard and watchlist | Follow selected stocks and see daily price movements at a glance. |
-| Stock explorer | Browse companies by sector, review historical prices and compare stocks side by side. |
-| Portfolio optimization | Generate suggested stock allocations based on risk preferences. |
-| Trend prediction | Explore model estimates alongside historical prices on each stock’s profile. |
-| AI chat and reports | Ask questions about selected stocks and generate a portfolio summary. |
+| Investor profile | Sign in and update risk preferences. |
+| Dashboard & watchlist | Track selected stocks and daily price changes. |
+| Stock explorer | Browse sectors, review price history and compare stocks. |
+| Portfolio optimization | Generate allocations based on risk preferences. |
+| Trend prediction | View model estimates alongside historical prices. |
+| AI chat & reports | Ask questions about stocks and generate portfolio summaries. |
 
-`Python` · `FastAPI` · `MongoDB` · `GitHub Actions` · `K-means`
+`Python` `FastAPI` `MongoDB` `GitHub Actions` `K-means`
 
-## Selected projects
+## `> selected_projects`
 
-### Machine learning
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/category0.svg" alt="Machine learning" />
+<h3><a href="https://github.com/mali499/Hotel_Booking_Cancellation_Audit">Hotel Booking Cancellation Audit</a></h3>
+<p>I traced perfect scores to two fields that revealed the outcome. After removing them and testing on later bookings, logistic regression led with a PR-AUC of 0.652.</p>
+<p><code>Python</code> <code>Jupyter</code> <code>XGBoost</code></p>
+<a href="https://github.com/mali499/Hotel_Booking_Cancellation_Audit">Source</a> · <a href="https://github.com/mali499/Hotel_Booking_Cancellation_Audit/blob/main/Hotel_Cancellation_Audit.ipynb">Notebook</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/category1.svg" alt="Motion design" />
+<h3><a href="https://github.com/mali499/Sidcup-Family-Golf">Sidcup Family Golf</a></h3>
+<p>I used scroll position to fade a video into black, move quotation marks and reveal content. Touch layouts keep descriptions visible without hovering.</p>
+<p><code>JavaScript</code> <code>GSAP</code> <code>ScrollTrigger</code></p>
+<a href="https://github.com/mali499/Sidcup-Family-Golf">Source</a> · <a href="https://mali499.github.io/Sidcup-Family-Golf/">Live demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/category2.svg" alt="Frontend development" />
+<h3><a href="https://github.com/mali499/Apple-Website-Clone">Apple Website Clone</a></h3>
+<p>I recreated product sections to practise visual hierarchy, image placement and spacing across a landing page.</p>
+<p><code>HTML</code> <code>CSS</code></p>
+<a href="https://github.com/mali499/Apple-Website-Clone">Source</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/category3.svg" alt="Object-oriented programming" />
+<h3><a href="https://github.com/mali499/C-Programs-using-OOP">C++ Programming</a></h3>
+<p>I built a cinema ticket manager and a library program to practise classes and inheritance, alongside exercises in sorting and searching.</p>
+<p><code>C++</code> <code>OOP</code></p>
+<a href="https://github.com/mali499/C-Programs-using-OOP">Source</a>
+</td>
+</tr>
+</table>
 
-**[Hotel Booking Cancellation Audit](https://github.com/mali499/Hotel_Booking_Cancellation_Audit)** &nbsp; · &nbsp; [View notebook](https://github.com/mali499/Hotel_Booking_Cancellation_Audit/blob/main/Hotel_Cancellation_Audit.ipynb)
-
-Two booking fields gave every model a perfect score because they revealed the outcome. I removed them and tested on later bookings. Logistic regression led on precision–recall AUC (**0.652**) and F1 (**0.564**).
-
-### Frontend development
-
-| Project | What I practised |
-| --- | --- |
-| [Sidcup Family Golf](https://github.com/mali499/Sidcup-Family-Golf) · [Live demo](https://mali499.github.io/Sidcup-Family-Golf/) | Synchronizing video fades with scrolling, tracking pointer movement and adapting GSAP animations for touch screens. |
-| [Apple Website Clone](https://github.com/mali499/Apple-Website-Clone) | Recreating product layouts with HTML and CSS, focusing on image placement, spacing and typography. |
-
-### Programming fundamentals
-
-**[C++ and Object-Oriented Programming](https://github.com/mali499/C-Programs-using-OOP)**
-
-I practised classes and inheritance through small programs, including a cinema ticket manager and a library application. The collection also covers searching, sorting and array operations.
-
----
-
-<p align="center">
-  <a href="https://github.com/mali499?tab=repositories">All repositories</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/muhammadali499/">Connect on LinkedIn</a>
-</p>
+<p align="center"><a href="https://github.com/mali499?tab=repositories">Explore all repositories</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/muhammadali499/">Connect on LinkedIn</a></p>
