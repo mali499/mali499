@@ -11,8 +11,7 @@
 </div>
 
 ## `> whoami`
-
-I’m Muhammad Ali, a computer science student in Lahore, Pakistan. I work on machine learning and interactive websites. Right now, I’m building a tool that helps investors explore Pakistani stocks and see how their risk preferences affect a portfolio.
+Computer Science undergraduate with industry experience in database engineering at Soloinsight and hands-on expertise in Ai-Full-stack development, machine learning and automated data pipelines.Experienced in developing RESTful APIs, optimizing SQL queries, integrating financial data and evaluating predictive models. Currently building an AI-powered stock portfolio optimization platform using Python and the MERN stack. Interested in Applied AI, Software Engineering and Forward Deployed Engineering roles focused on solving real-world business problems.
 
 ## `> tech_stack`
 
