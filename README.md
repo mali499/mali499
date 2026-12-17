@@ -8,8 +8,6 @@
 
 <a href="https://www.linkedin.com/in/muhammadali499/"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
 <a href="https://github.com/mali499?tab=repositories"><img src="assets/repos.svg" alt="Repositories" /></a>
-<a href="https://mali499.github.io/Sidcup-Family-Golf/"><img src="assets/demo.svg" alt="Live Demo" /></a>
- 
 </div>
 
 ## `> whoami`
