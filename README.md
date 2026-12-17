@@ -16,8 +16,6 @@ I’m Muhammad Ali, a computer science student in Lahore, Pakistan. I work on ma
 
 ## `> tech_stack`
 
-## `> tech_stack`
-
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -26,7 +24,7 @@ I’m Muhammad Ali, a computer science student in Lahore, Pakistan. I work on ma
 
 <img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" height="45"/>
 
-<br><br>
+<br>
 
 `Python` `C++` `JavaScript`
 
@@ -39,7 +37,7 @@ Object-oriented programming, problem-solving, data structures, algorithms and au
 
 <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="45"/>
 
-<br><br>
+<br>
 
 `Scikit-learn` `Pandas` `NumPy` `XGBoost`
 
@@ -55,7 +53,7 @@ Predictive modeling, data preprocessing, clustering, feature engineering and mod
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" height="45"/>
 
-<br><br>
+<br>
 
 `HTML5` `CSS3` `JavaScript` `React` `GSAP`
 
@@ -68,7 +66,7 @@ Responsive interfaces, interactive animations, DOM manipulation and component-ba
 
 <img src="https://skillicons.dev/icons?i=fastapi,mongodb,python&theme=dark" height="45"/>
 
-<br><br>
+<br>
 
 `FastAPI` `MongoDB` `REST APIs` `JWT`
 
@@ -84,7 +82,7 @@ API development, authentication, database management and third-party data integr
 
 <img src="https://skillicons.dev/icons?i=python,mongodb,githubactions&theme=dark" height="45"/>
 
-<br><br>
+<br>
 
 `ETL` `Data Pipelines` `Data Validation`
 
@@ -97,7 +95,7 @@ Automated data collection, historical data processing, scheduled updates and rec
 
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" height="45"/>
 
-<br><br>
+<br>
 
 `Git` `GitHub` `GitHub Actions` `VS Code`
 
