@@ -16,9 +16,96 @@ I’m Muhammad Ali, a computer science student in Lahore, Pakistan. I work on ma
 
 ## `> tech_stack`
 
-<p align="center">
-<img src="assets/tech.svg" alt="Python, FastAPI, MongoDB, GitHub Actions, C++, JavaScript, HTML, CSS, Git and GitHub" width="80%"/>
-</p>
+## `> tech_stack`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" height="45"/>
+
+<br><br>
+
+`Python` `C++` `JavaScript`
+
+Object-oriented programming, problem-solving, data structures, algorithms and automation.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="45"/>
+
+<br><br>
+
+`Scikit-learn` `Pandas` `NumPy` `XGBoost`
+
+Predictive modeling, data preprocessing, clustering, feature engineering and model evaluation.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" height="45"/>
+
+<br><br>
+
+`HTML5` `CSS3` `JavaScript` `React` `GSAP`
+
+Responsive interfaces, interactive animations, DOM manipulation and component-based development.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=fastapi,mongodb,python&theme=dark" height="45"/>
+
+<br><br>
+
+`FastAPI` `MongoDB` `REST APIs` `JWT`
+
+API development, authentication, database management and third-party data integration.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Data Engineering
+
+<img src="https://skillicons.dev/icons?i=python,mongodb,githubactions&theme=dark" height="45"/>
+
+<br><br>
+
+`ETL` `Data Pipelines` `Data Validation`
+
+Automated data collection, historical data processing, scheduled updates and recovery workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" height="45"/>
+
+<br><br>
+
+`Git` `GitHub` `GitHub Actions` `VS Code`
+
+Version control, workflow automation, debugging and project management.
+
+</td>
+</tr>
+</table>
 
 ## `> final_year_project`
 
