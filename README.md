@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Muhammad Ali · Computer Science · University of Lahore" width="100%"/>
 
-<img src="assets/typing.svg" alt="Applied machine learning · Data engineering · Frontend development" width="85%"/>
+<img src="assets/typing.svg" alt="Applied machine learning · Data engineering · Ai powered Fintech Developer" width="85%"/>
 
 <br>
 
